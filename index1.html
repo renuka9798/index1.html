@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Home Tutor</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: rgb(232, 162, 241);
+            background-image: url(i5.jpg);
+        }
+
+        header {
+            background: #b168c5;
+            padding: 15px;
+            text-align: center;
+            color: white;
+        }
+
+        nav {
+            background: #e691e9;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: black;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: rgb(215, 244, 164);
+        }
+
+        .container {
+            padding: 20px;
+        }
+
+        .box {
+            background: rgb(232, 219, 143);
+            padding: 5px;
+            margin: 0px;
+            border-radius: 8px;
+        }
+
+        .tutor-card {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-left: 150px;
+
+
+        }
+
+        .tutor-info {
+            width: 75%;
+        }
+
+        .tutor-card button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            cursor: pointer;
+            margin-right: 90px;
+
+
+        }
+
+        footer {
+            background: #fa97fb;
+            color: black;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        img {
+            width: 150px;
+            transition: 0.5;
+        }
+
+        img:hover {
+            transform: scale(1.2);
+        }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Home Tutor Services</h1>
+
+    </header>
+
+    <nav>
+        <b>
+            <p>Find the Best Tutors Near You</p>
+        </b>
+    </nav>
+
+    <div class="container">
+
+
+        <div class="box">
+            <center>
+
+                <h2>--- Our Tutors ---</h2>
+                <hr>
+            </center>
+
+            <div class="tutor-card">
+                <img src="tutor1.jpg" width="150" height="150">
+                <div class="tutor-info">
+                    <h3>Rahul Sharma</h3>
+                    <p>Subject: Maths</p>
+                    <p>Experience: 5 Years</p>
+                    <p>Location: Solapur</p>
+                </div>
+                <button onclick="showDetails('Rahul Sharma - Expert in Algebra & Geometry')">View</button>
+            </div>
+
+            <hr>
+
+            <div class="tutor-card">
+                <img src="tutor2.jpg" width="160" height="150">
+                <div class="tutor-info">
+                    <h3>Priya Patil</h3>
+                    <p>Subject: Science</p>
+                    <p>Experience: 4 Years</p>
+                    <p>Location: Pune</p>
+                </div>
+                <button onclick="showDetails('Priya Patil - Physics & Chemistry Specialist')">View</button>
+            </div>
+
+            <hr>
+
+            <div class="tutor-card">
+                <img src="tutor.3.jpg" width="160" height="150">
+                <div class="tutor-info">
+                    <h3>Amit Desai</h3>
+                    <p>Subject: English</p>
+                    <p>Experience: 6 Years</p>
+                    <p>Location: Mumbai</p>
+
+                </div>
+
+                <button onclick="showDetails('Amit Desai - Grammar & Spoken English Expert')">View</button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer>
+        <b><p>© 2026 Home Tutor Services</p></b>
+    </footer>
+
+    <script>
+        function showDetails(info) {
+            alert(info);
+        }
+    </script>
+
+</body>
+
+</html>
